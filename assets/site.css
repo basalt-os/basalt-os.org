@@ -1248,6 +1248,64 @@ code {
   margin-top: 1.5rem;
 }
 
+/* Download page: the image's facts and the verification commands. */
+
+.facts {
+  display: grid;
+  gap: 0.5rem;
+  margin: 1.5rem 0 0;
+  max-width: 44rem;
+  padding: 1rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+}
+
+.facts div {
+  display: grid;
+  gap: 0.15rem;
+}
+
+.facts dt {
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+
+.facts dd {
+  margin: 0;
+  min-width: 0;
+}
+
+/* Long hashes and fingerprints wrap instead of widening the page. */
+.hash {
+  overflow-wrap: anywhere;
+}
+
+.commands {
+  margin: 1.25rem 0 0;
+  max-width: 52rem;
+  padding: 1rem 1.25rem;
+  overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  font-family: var(--mono);
+  font-size: 0.85rem;
+  line-height: 1.6;
+}
+
+.commands code {
+  padding: 0;
+  border: 0;
+  background: none;
+  font-size: inherit;
+}
+
+.sub-title {
+  margin-top: 2rem;
+  font-size: 1.25rem;
+}
+
 /* Wider screens */
 
 @media (min-width: 40rem) {
@@ -1297,6 +1355,11 @@ code {
 
   .page-head {
     padding-block: 3rem 3.5rem;
+  }
+
+  .facts div {
+    grid-template-columns: 9rem 1fr;
+    gap: 1rem;
   }
 
   .lb-prev {

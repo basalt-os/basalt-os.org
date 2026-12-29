@@ -1,0 +1,26 @@
+# Basalt OS
+
+> Basalt OS is a Linux distribution based on Fedora, built security and AI first: SELinux enforcing, LUKS2 disk encryption unlocked by the TPM 2.0, a btrfs snapshot before and after every package change with rollback, Secure Boot through Fedora's signed boot chain, signed packages from obpkg.org, and a confined local assistant that applies nothing without the person's confirmation. It is pre-alpha and not for production. Basalt OS is part of OpenBasalt and is not affiliated with or endorsed by the Fedora Project or Red Hat.
+
+The first image, 44.0-alpha.1 (released {{RELEASE_DATE}}), is a live desktop for x86_64 computers with UEFI. It can be tried without installing and installed from. It is meant for virtual machines and spare computers; back up first.
+
+## Pages
+
+- [Home](https://basalt-os.org/): what Basalt OS is, its principles and the roadmap
+- [Download](https://basalt-os.org/download/): the 44.0-alpha.1 image, its size, SHA-256 and signed checksums, and how to verify them
+- [Security](https://basalt-os.org/security/): the security model in plain language
+- [Gallery](https://basalt-os.org/gallery/): screenshots and design mockups, with versions
+
+## Documentation
+
+- [Release notes 44.0-alpha.1](https://github.com/basalt-os/basalt-os/blob/main/docs/releases/44.0-alpha.1.md)
+- [Install guide](https://github.com/basalt-os/basalt-os/blob/main/docs/install-guide.md)
+- [Hardware: requirements, tested and not tested](https://github.com/basalt-os/basalt-os/blob/main/docs/hardware.md)
+- [Known issues](https://github.com/basalt-os/basalt-os/blob/main/docs/known-issues.md)
+- [Verifying a download](https://github.com/basalt-os/basalt-os/blob/main/docs/verify-download.md)
+- [Source and README](https://github.com/basalt-os/basalt-os)
+
+## Contact
+
+- Feedback: https://basalt-os.org/#feedback or feedback@basalt-os.org
+- Security reports: https://github.com/basalt-os/basalt-os/blob/main/SECURITY.md

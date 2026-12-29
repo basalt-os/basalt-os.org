@@ -40,7 +40,7 @@
     <meta name="twitter:image" content="https://basalt-os.org/assets/og/home.png" />
     <meta name="twitter:image:alt" content="Basalt OS logo: an open hexagonal basalt column ring with a terra roxa core, and the line A secure, light Linux distribution with a local, offline assistant." />
 
-    <link rel="stylesheet" href="assets/site.css?v=6" />
+    <link rel="stylesheet" href="assets/site.css?v=7" />
     <!-- Umami, self-hosted. No cookies, no cross-site identifier, no personal
          data. data-do-not-track makes it stand down for anyone whose browser
          asks not to be tracked, and data-domains keeps it quiet on forks and
@@ -65,6 +65,8 @@
       "applicationCategory": "Operating system",
       "operatingSystem": "Linux, based on Fedora",
       "creativeWorkStatus": "Pre-alpha",
+      "softwareVersion": "44.0-alpha.1",
+      "downloadUrl": "https://basalt-os.org/download/",
       "license": "https://www.apache.org/licenses/LICENSE-2.0",
       "image": "https://basalt-os.org/assets/og/home.png",
       "screenshot": "https://basalt-os.org/assets/gallery/login-1600.webp",
@@ -101,6 +103,7 @@
           </picture>
         </a>
         <nav class="nav" aria-label="Main">
+          <a href="download/">Download</a>
           <a class="nav-optional" href="#ai-first">AI first</a>
           <a href="gallery/">Gallery</a>
           <a href="security/">Security</a>
@@ -126,10 +129,12 @@
             Secure defaults from the first boot, updates you can undo because the system takes a
             snapshot before and after every change, and an assistant that runs on your machine.
             Install it once and keep it current with dnf.
-            Basalt OS is in early development and there is nothing to download yet.
+            Basalt OS is in early development. The first alpha image, 44.0-alpha.1, is a live
+            desktop you can try without installing: for virtual machines and spare computers.
           </p>
           <div class="actions">
-            <a class="button primary" href="https://github.com/basalt-os">
+            <a class="button primary" href="download/">Download 44.0-alpha.1</a>
+            <a class="button" href="https://github.com/basalt-os">
               <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
               github.com/basalt-os
             </a>
@@ -245,7 +250,8 @@
               <h3>Signed packages</h3>
               <p>
                 Packages and the repository metadata are signed, and the system checks signatures
-                before it installs an update. Signed checksums for the installation media are planned.
+                before it installs an update. Installation images come with checksums signed by the
+                OpenBasalt release key.
               </p>
             </li>
             <li class="principle">
@@ -296,8 +302,9 @@
           <p class="eyebrow">Roadmap</p>
           <h2 id="roadmap-title">Small steps, each one usable.</h2>
           <p class="section-intro">
-            The order of the work, not a schedule. Done means it works in the source today; nothing
-            is released yet, and plans can change as we learn.
+            The order of the work, not a schedule. Done means it works in the source today; the
+            first alpha image is out, nothing is released as stable yet, and plans can change as we
+            learn.
           </p>
           <ol class="roadmap">
             <li class="step done">
@@ -376,9 +383,9 @@
                 <span class="tag tag-current">Pre-alpha</span>
               </div>
               <ul class="checklist">
-                <li>A live ISO, to boot and look around without installing anything, is coming soon.</li>
-                <li>Today you can build the installer ISO from the source and install it in a virtual machine. The steps are in the <a href="https://github.com/basalt-os/basalt-os#build">README of basalt-os/basalt-os</a> and in its <a href="https://github.com/basalt-os/basalt-os/blob/main/docs/lab.md">lab guide</a>.</li>
-                <li>It is early work: use a virtual machine or a spare computer, not one with data you need.</li>
+                <li><a href="download/">Download 44.0-alpha.1</a>, a live desktop image to boot and look around without installing anything, and to install from. Verify it with its signed checksums.</li>
+                <li>Read the <a href="https://github.com/basalt-os/basalt-os/blob/main/docs/install-guide.md">install guide</a> and the <a href="https://github.com/basalt-os/basalt-os/blob/main/docs/known-issues.md">known issues</a> first.</li>
+                <li>It is early work: use a virtual machine or a spare computer, not one with data you need, and back up first.</li>
               </ul>
             </div>
             <div class="ai-col">
