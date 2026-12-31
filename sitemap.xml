@@ -2,18 +2,18 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://basalt-os.org/</loc>
-    <lastmod>{{RELEASE_DATE}}</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://basalt-os.org/download/</loc>
-    <lastmod>{{RELEASE_DATE}}</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://basalt-os.org/gallery/</loc>
-    <lastmod>{{RELEASE_DATE}}</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
   <url>
     <loc>https://basalt-os.org/security/</loc>
-    <lastmod>{{RELEASE_DATE}}</lastmod>
+    <lastmod>2026-12-31</lastmod>
   </url>
 </urlset>

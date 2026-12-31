@@ -64,14 +64,12 @@ of the sitemap.
 
 ## Download page
 
-`download/index.html` describes the current image. Its file name, size,
-SHA-256, release date and checksum file names are written as `{{...}}`
-placeholders (listed in a comment at the top of that page) until the
-release: replace each one across the repository, also in `sitemap.xml` and
-`llms.txt`, and check that `grep -rn '{{' .` prints nothing. For a new
-image, update the version on the download page, the home page (hero,
-"Try it", JSON-LD `softwareVersion`), `llms.txt` and the links to its
-release notes.
+`download/index.html` describes the current image: its file name, size,
+SHA-256, release date, the links into its directory under
+https://obpkg.org/iso/testing/ and the commit it was built from. For a new
+image, update these on the download page, the version on the home page
+(hero, "Try it", JSON-LD `softwareVersion`), `llms.txt`, the `lastmod`
+dates in `sitemap.xml` and the links to its release notes.
 
 ## Gallery
 

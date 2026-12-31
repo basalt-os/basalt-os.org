@@ -2,7 +2,7 @@
 
 > Basalt OS is a Linux distribution based on Fedora, built security and AI first: SELinux enforcing, LUKS2 disk encryption unlocked by the TPM 2.0, a btrfs snapshot before and after every package change with rollback, Secure Boot through Fedora's signed boot chain, signed packages from obpkg.org, and a confined local assistant that applies nothing without the person's confirmation. It is pre-alpha and not for production. Basalt OS is part of OpenBasalt and is not affiliated with or endorsed by the Fedora Project or Red Hat.
 
-The first image, 44.0-alpha.1 (released {{RELEASE_DATE}}), is a live desktop for x86_64 computers with UEFI. It can be tried without installing and installed from. It is meant for virtual machines and spare computers; back up first.
+The first image, 44.0-alpha.1 (released 2026-12-31), is a live desktop for x86_64 computers with UEFI. It can be tried without installing and installed from. It is an alpha for testers, meant for virtual machines and spare computers; back up first. Download directory: https://obpkg.org/iso/testing/44.0-alpha.1/
 
 ## Pages
 
