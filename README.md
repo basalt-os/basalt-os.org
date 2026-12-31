@@ -11,6 +11,7 @@ domain set in `CNAME`.
 
 ```
 index.html               home page
+download/index.html      download: the current image, its checksums, how to verify it
 gallery/index.html       gallery: screenshots and design mockups, with versions
 security/index.html      the security model in plain language, linking the docs
 404.html                 not found page
@@ -26,6 +27,7 @@ assets/og/               Open Graph images, 1200x630, one per indexable page
 assets/social-preview.*  the earlier 1280x640 social image (PNG and SVG source)
 assets/, favicon.ico     favicons and touch icon
 robots.txt, sitemap.xml
+llms.txt                 a plain summary of the site and the docs for language models
 CNAME, .nojekyll         GitHub Pages settings
 ```
 
@@ -55,10 +57,19 @@ browsers pick up the new file.
 
 Every indexable page has its own title and description, a canonical URL, Open
 Graph and Twitter tags with a 1200x630 image from `assets/og/`, and is listed
-in `sitemap.xml` with its `lastmod`. The home page carries JSON-LD for Basalt
-OS as a SoftwareApplication, with its pre-alpha status and no offer until
-there is a release. The 404 page and `feedback/*` are `noindex` and stay out
+in `sitemap.xml` with its `lastmod`, and in `llms.txt`. The home page carries
+JSON-LD for Basalt OS as a SoftwareApplication, with its pre-alpha status, the
+current image's version and the download page, and no offer. The 404 page and `feedback/*` are `noindex` and stay out
 of the sitemap.
+
+## Download page
+
+`download/index.html` describes the current image: its file name, size,
+SHA-256, release date, the links into its directory under
+https://obpkg.org/iso/testing/ and the commit it was built from. For a new
+image, update these on the download page, the version on the home page
+(hero, "Try it", JSON-LD `softwareVersion`), `llms.txt`, the `lastmod`
+dates in `sitemap.xml` and the links to its release notes.
 
 ## Gallery
 
